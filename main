@@ -186,7 +186,7 @@ def plot_fecal_graph(fecal_data, image_path):
     axes.grid(color='gray', linestyle='--', linewidth=1)
     figure.legend(loc='right')
     figure.savefig(image_path, dpi=300)
-    plt.show(figure)
+    plt.show()
 
 
 def get_group_values(organ_data, treatment):
@@ -249,7 +249,7 @@ def plot_organ_boxplot(organ_data, title, image_path):
     axes.grid(color='gray', linestyle='--', linewidth=1)
     figure.legend(loc='right')
     figure.savefig(image_path, dpi=300)
-    plt.show(figure)
+    plt.show()
 
 
 def main():
