@@ -4,7 +4,7 @@ Le but du programme est de traiter un fichier CSV qui contient les résultats d'
 
 - la quantité de bactéries vivantes dans les fèces au cours de l'expérience (zone entre  minimum et  maximum de chaque groupe, avec la courbe de la moyenne) ;
 - la quantité de bactéries vivantes dans le caecum (diagramme en boîte avec chaque souris représentée par un point) ;
-- la quantité de bactéries vivantes dans l'iléon (même type de graphique).
+- la quantité de bactéries vivantes dans l'ileum (même type de graphique).
 
 Le groupe antibiotique est toujours en rouge et le groupe placebo en bleu.
 
